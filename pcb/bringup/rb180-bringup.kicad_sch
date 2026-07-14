@@ -11133,9 +11133,9 @@
 		)
 		(uuid "bea2c404-fe62-417a-8ad5-c07cc6779ae9")
 	)
-	(text "High cutoff: 15.6 kHz\nLow cutoff (Rload = 32): 93 Hz"
+	(text "High cutoff: 14.9 kHz\nLow cutoff (Rload = 32): 637 Hz (yikes)\nLow cutoff (Rload = 1k): 125 Hz"
 		(exclude_from_sim no)
-		(at 158.75 166.37 0)
+		(at 158.75 165.608 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11475,6 +11475,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94cd8424-391e-45f6-887d-91134f91bf27")
+	)
+	(junction
+		(at 151.13 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b9f81f4-8c78-4143-86d5-ad44d07660cd")
 	)
 	(junction
 		(at 46.99 33.02)
@@ -14336,6 +14342,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 179.07) (xy 144.78 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dfff5c4-fc7a-4b06-b3f2-dd2fbcde4b4b")
+	)
+	(wire
+		(pts
 			(xy 35.56 43.18) (xy 46.99 43.18)
 		)
 		(stroke
@@ -14553,6 +14569,16 @@
 			(type default)
 		)
 		(uuid "75fcbc2b-2723-4b18-81ff-a6bb0a9c0d88")
+	)
+	(wire
+		(pts
+			(xy 144.78 185.42) (xy 144.78 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763ef1f9-498b-40a6-8d8c-3e587f89c31b")
 	)
 	(wire
 		(pts
@@ -14996,6 +15022,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 186.69) (xy 151.13 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87324943-2137-4ee6-b70d-bee6aca02add")
+	)
+	(wire
+		(pts
 			(xy 314.96 68.58) (xy 317.5 68.58)
 		)
 		(stroke
@@ -15156,7 +15192,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 185.42) (xy 151.13 187.96)
+			(xy 151.13 185.42) (xy 151.13 186.69)
 		)
 		(stroke
 			(width 0)
@@ -15923,6 +15959,16 @@
 			(type default)
 		)
 		(uuid "b317e491-fc6e-48e3-ad35-d177adba536d")
+	)
+	(wire
+		(pts
+			(xy 151.13 186.69) (xy 151.13 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b361d8d8-0a62-4c7a-bde1-60a58a3c49dc")
 	)
 	(wire
 		(pts
@@ -17023,6 +17069,16 @@
 			(type default)
 		)
 		(uuid "e0689329-31dc-44d3-bffa-71ae2877c832")
+	)
+	(wire
+		(pts
+			(xy 144.78 179.07) (xy 144.78 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e068b21a-9f1c-475c-b978-d6b6a0efee04")
 	)
 	(wire
 		(pts
@@ -20555,7 +20611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02201a9c-555d-46e7-ac8b-46ac453a983f")
-		(property "Reference" "R22"
+		(property "Reference" "R23"
 			(at 293.37 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20628,7 +20684,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R22")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -21326,7 +21382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0890cdf5-5b7f-44c8-98f4-7fda94078c31")
-		(property "Reference" "R14"
+		(property "Reference" "R15"
 			(at 242.57 251.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21399,7 +21455,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -24705,7 +24761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3464de30-925a-4428-8735-67580b415390")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 242.57 247.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24778,7 +24834,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -26274,7 +26330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b492950-e0bf-4e16-8698-971ad414d739")
-		(property "Reference" "R8"
+		(property "Reference" "R9"
 			(at 153.67 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26347,7 +26403,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R8")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -28009,7 +28065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e4def70-7964-4459-9e0e-7f6aac7aaba7")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 172.72 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28084,7 +28140,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -28101,7 +28157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f4e09d0-f614-4567-8aa6-d9d326f398bc")
-		(property "Reference" "R20"
+		(property "Reference" "R21"
 			(at 242.57 274.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28174,7 +28230,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R20")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -29771,7 +29827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "848adce2-80f1-43c4-b9ec-6cba89adfddd")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 180.34 223.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29844,7 +29900,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -30964,7 +31020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93c5e40b-90e8-4243-b003-d941582ece15")
-		(property "Reference" "R21"
+		(property "Reference" "R22"
 			(at 254 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31039,7 +31095,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -31841,6 +31897,97 @@
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
 					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 144.78 182.88 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fea2042-ba34-4384-9de0-c8710059f881")
+		(property "Reference" "R8"
+			(at 147.32 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 147.32 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6db0dbf5-481e-4129-9c9c-722ff9d81171")
+		)
+		(pin "2"
+			(uuid "e551ec2e-610d-4a46-8cf2-16d9f52c2096")
+		)
+		(instances
+			(project "rb180-bringup"
+				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -34235,7 +34382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c67be7a4-f0f4-486b-93bf-4384ab336ccc")
-		(property "Reference" "R19"
+		(property "Reference" "R20"
 			(at 242.57 270.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34308,7 +34455,98 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R19")
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 151.13 182.88 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c790666b-fc86-4ba3-baf3-b45537a9deec")
+		(property "Reference" "R10"
+			(at 153.67 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 153.67 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 151.13 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 151.13 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 151.13 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6b310b1-1193-4b8e-8bf8-7d85abff7019")
+		)
+		(pin "2"
+			(uuid "5167ae92-0dd7-4d10-b7a8-a59b612e6000")
+		)
+		(instances
+			(project "rb180-bringup"
+				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -35817,7 +36055,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "daa03865-9638-4e9b-9624-adb0257fef8e")
-		(property "Reference" "R18"
+		(property "Reference" "R19"
 			(at 242.57 266.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35890,7 +36128,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R18")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -36489,7 +36727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1f62bf9-af25-4822-832d-636faf7c7ab9")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 179.07 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36564,7 +36802,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -36904,7 +37142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6163a32-d49b-45cf-be6b-ab043c4b4e20")
-		(property "Reference" "R17"
+		(property "Reference" "R18"
 			(at 242.57 262.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36977,7 +37215,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R17")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -37495,7 +37733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0c1fedc-4d91-47b9-9325-cc7b2138e264")
-		(property "Reference" "R16"
+		(property "Reference" "R17"
 			(at 242.57 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37568,7 +37806,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R16")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -37723,96 +37961,6 @@
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
 					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 151.13 182.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3107675-1f5b-4282-8599-826f87a3c0df")
-		(property "Reference" "R9"
-			(at 153.67 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "220"
-			(at 153.67 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "esistor_SMD:R_0402_1005Metric"
-			(at 151.13 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 151.13 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 151.13 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a43c52dc-c3da-4762-8ffd-521bd9913c14")
-		)
-		(pin "2"
-			(uuid "c8900547-9955-4d9f-9fa7-8397f8830ac6")
-		)
-		(instances
-			(project "rb180-bringup"
-				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -38137,7 +38285,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f85ea7a9-e505-40ac-b304-60a71d7c3685")
-		(property "Reference" "R15"
+		(property "Reference" "R16"
 			(at 242.57 255.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38210,7 +38358,7 @@
 		(instances
 			(project "rb180-bringup"
 				(path "/1bad6bfc-132d-43e9-b5a8-61ef217fd921"
-					(reference "R15")
+					(reference "R16")
 					(unit 1)
 				)
 			)
